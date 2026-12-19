@@ -62,7 +62,7 @@ export default function AboutSection() {
   <div className="grid grid-cols-3 gap-4">
     {[
       { v: '1+', lKey: 'statYears' },
-      { v: '1500+', lKey: 'statMembers' },
+      { v: '2000+', lKey: 'statMembers' },
       { v: '4.9', lKey: 'statRating', rating: true },
     ].map((s) => (
       <div key={s.lKey} className="text-center">
