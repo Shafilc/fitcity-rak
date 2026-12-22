@@ -78,7 +78,7 @@ const en = {
     statMembers: 'Members',
     statRating: 'Rating',
     features: [
-      { title: 'Top-Class Equipment', desc: "Premium machines and free weights covering every muscle group — everything you need, nothing you don't." },
+      { title: 'Top Class Equipment', desc: "Premium machines and free weights covering every muscle group — everything you need, nothing you don't." },
       { title: 'Expert Coaches',      desc: 'Experienced trainers with great vibes and real expertise. Personalized guidance for your specific goals.' },
       { title: 'Spotless Facility',   desc: 'Hygiene is taken seriously here. Clean equipment, fresh atmosphere, impeccable standards every day.' },
       { title: 'Incredible Ambience', desc: 'Inspiring wall graphics and a motivating atmosphere that elevates every workout session.' },
