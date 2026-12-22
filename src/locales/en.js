@@ -10,7 +10,7 @@ const en = {
     langLabel: 'AR',
   },
   hero: {
-    line1: 'YOUR CITY',
+    line1: 'YOUR CITY.',
     line2a: 'YOUR ',
     line2b: 'FITNESS.',
     line3a: 'YOUR ',
