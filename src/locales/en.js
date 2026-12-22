@@ -29,11 +29,11 @@ const en = {
     heading: 'Programs',
     learnMore: 'Learn More',
     items: [
-      { title: 'Aerobics',            desc: 'Boost stamina, improve flexibility and burn calories through energetic cardio-focused sessions.' },
       { title: 'Fitness Program',     desc: 'A complete body conditioning program designed to improve strength, endurance and mobility.' },
-      { title: 'Personal Training',   desc: 'Get one-on-one expert guidance with customized workouts tailored to your fitness goals.' },
       { title: 'Strength Training',   desc: 'Build muscle, increase power and develop total-body strength with progressive training plans.' },
+      { title: 'Personal Training',   desc: 'Get one-on-one expert guidance with customized workouts tailored to your fitness goals.' },
       { title: 'Weight Loss & Gain',  desc: 'Scientifically designed programs focused on healthy fat loss or effective muscle weight gain.' },
+      { title: 'Aerobics',            desc: 'Boost stamina, improve flexibility and burn calories through energetic cardio-focused sessions.' },
       { title: 'Nutritional Program', desc: 'Personalized nutrition guidance and meal planning to support your fitness transformation.' },
     ],
   },
